@@ -15,7 +15,7 @@ Estudiante de 5.º año de Ingeniería en Sistemas de Información, UTN FRSF · 
 
 **Ahora**
 
-- Agente de WhatsApp con Google Gemini y tool calling para mi SaaS de turnos.
+- turnlow.com.ar
 
 **Stack**
 
