@@ -17,7 +17,7 @@ Estudiante de 5.º año de Ingeniería en Sistemas de Información, UTN FRSF · 
 
 Trabajando en un producto dedicado a recuperar clientes, olvidarte de agendar turnos y tener un agente de IA que resuelva los conflictos por vos
 
-[](https://turnlow.com.ar)
+[Turnlow](https://turnlow.com.ar)
 
 **Stack**
 
